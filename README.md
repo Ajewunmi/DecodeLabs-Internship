@@ -54,7 +54,7 @@ The dashboard includes:
 ---
 
 ## Dashboard Preview
-![Dashboard Screenshot](DECODELABS_PROJECT_KABIRAT/DECODELABS_DB_KABIRAT.png)
+![Dashboard Screenshot](DECODELABS%20PROJECT_KABIRAT/DECODELABS_DB_KABIRAT.png)
 
 ---
 
